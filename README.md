@@ -1,4 +1,4 @@
-## Hi there 👋
+![Contribution to Grass](https://raw.githubusercontent.com/ly864568/ly864568/refs/heads/output/output.png)
 
 <!--
 **ly864568/ly864568** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
